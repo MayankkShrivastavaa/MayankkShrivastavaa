@@ -2,7 +2,7 @@
 
 # Hi, I'm Mayank Shrivastava
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=440&lines= Building+Web+Applications; Turning+ideas+into+software+through+hands-on+development." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=440&lines= Building+Web+Applications;Turning+ideas+into+software." alt="Typing SVG" />
 
 Pre-final Year IT Undergraduate
 
@@ -74,15 +74,19 @@ Currently, I'm focused on strengthening my skills in **Data Structures & Algorit
 ## Connect
 
 <p align="center">
+
 <a href="https://github.com/MayankkShrivastavaa">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=github"/>
 </a>
+
 <a href="https://www.linkedin.com/in/mayank-shrivastava-4bb4473a5">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
+
 <a href="mailto:shrivastava.mayank.me@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
+
 </p>
 
 <div align="center">
