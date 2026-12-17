@@ -65,7 +65,7 @@ An interactive React app that visualizes how sorting algorithms work, step by st
 
 ---
 
-### 🗂️ [Leave Manager](https://github.com/MayankkShrivastavaa/Leave-Manager) · 
+### 🗂️ [Leave Manager](https://github.com/MayankkShrivastavaa/Leave-Manager) 
 A backend-focused leave management system built around clean separation of concerns.
 
 - REST API in Express.js organized into config, controller, model, and utility layers
@@ -75,7 +75,7 @@ A backend-focused leave management system built around clean separation of conce
 
 ---
 
-### 📰 [News Hub](https://github.com/MayankkShrivastavaa/News-Portal-Website) · 
+### 📰 [News Hub](https://github.com/MayankkShrivastavaa/News-Portal-Website) 
 A multi-page React news application powered by an external news API.
 
 - Client-side routing across Home, Article Details, About, Contact, and 404 pages
